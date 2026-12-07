@@ -6,7 +6,7 @@
 <title>PORT – תהליכים מוצאים עוגן</title>
 <meta name="description" content="PORT בונה לארגונים תהליכי עבודה ברורים, בעזרת טכנולוגיה וכלי בינה מלאכותית.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@200;300;400;500&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;font-family:'Heebo','Arial Hebrew',Arial,sans-serif;color:#0f1b33;background:#faf8f5}
 a{color:#2f5fc4}a:hover{color:#0f1b33}
@@ -15,8 +15,14 @@ a{color:#2f5fc4}a:hover{color:#0f1b33}
 .wrap{max-width:1180px;margin:0 auto;padding:0 32px;box-sizing:border-box}
 .jog{height:72px}
 .jog svg{position:absolute;top:0;right:0;width:88px;height:72px}
-.q{color:#fff;text-decoration:none;display:inline-block;padding:10px 0;border-bottom:1px solid transparent}
+.q{color:#fff;text-decoration:none;display:inline-block;padding:13px 0;border-bottom:1px solid transparent}
 .q:hover{border-bottom-color:#4a7fe0}
+.fq{border-top:1px solid #e2dccf}
+.fq summary{list-style:none;cursor:pointer;padding:22px 0;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:20px;font-weight:400}
+.fq summary::-webkit-details-marker{display:none}
+.fq .pl{color:#2f5fc4;font-size:22px;line-height:1;flex:none}
+.fq .pl::after{content:"+"}
+.fq[open] .pl::after{content:"−"}
 @media (max-width:680px){.row{gap:18px}.hero-h{font-size:44px!important}.two{grid-template-columns:minmax(0,1fr)!important}}
 </style>
 <style>
@@ -31,21 +37,21 @@ a{color:#2f5fc4}a:hover{color:#0f1b33}
 <div style="position:absolute;top:0;left:32px;right:32px;height:200px;overflow:hidden">
 <svg viewBox="0 0 1000 200" style="position:absolute;top:0;right:0;width:1000px;height:200px" aria-hidden="true">
 <g fill="none" stroke="#4a7fe0" stroke-width="2" stroke-linecap="round">
-<path d="M 40 0 L 40 15 Q 40 24 46.4 30.4 L 57.6 41.6 Q 64 48 73 48 L 831 48 Q 840 48 846.4 54.4 L 897.6 105.6 Q 904 112 913 112 L 921 112 Q 930 112 936.4 118.4 L 949.6 131.6 Q 956 138 956 147 L 956 200" stroke-opacity="0.48"/>
-<path d="M 180 0 L 180 79 Q 180 88 186.4 94.4 L 205.6 113.6 Q 212 120 221 120 L 883 120 Q 892 120 898.4 126.4 L 949.6 177.6 Q 956 184 956 191.2 L 956 200" stroke-opacity="0.42"/>
-<path d="M 320 0 L 320 51 Q 320 60 313.6 66.4 L 290.4 89.6 Q 284 96 284 105 L 284 135 Q 284 144 290.4 150.4 L 313.6 173.6 Q 320 180 329 180 L 947 180 Q 956 180 956 189 L 956 200" stroke-opacity="0.36"/>
-<path d="M 490 0 L 490 51 Q 490 60 483.6 66.4 L 460.4 89.6 Q 454 96 454 105 L 454 111 Q 454 120 460.4 126.4 L 483.6 149.6 Q 490 156 499 156 L 947 156 Q 956 156 956 165 L 956 200" stroke-opacity="0.50"/>
-<path d="M 640 0 L 640 63 Q 640 72 646.4 78.4 L 669.6 101.6 Q 676 108 685 108 L 811 108 Q 820 108 826.4 114.4 L 849.6 137.6 Q 856 144 865 144 L 947 144 Q 956 144 956 153 L 956 200" stroke-opacity="0.42"/>
-<path d="M 790 0 L 790 47 Q 790 56 796.4 62.4 L 839.6 105.6 Q 846 112 855 112 L 947 112 Q 956 112 956 121 L 956 200" stroke-opacity="0.34"/>
-<path d="M 956 150 V 200"/>
+<path d="M 40 0 L 40 15 Q 40 24 46.4 30.4 L 57.6 41.6 Q 64 48 73 48 L 831 48 Q 840 48 846.4 54.4 L 897.6 105.6 Q 904 112 913 112 L 921 112 Q 930 112 936.4 118.4 L 949.6 131.6 Q 956 138 956 147 L 956 200" stroke-opacity="0.48"></path>
+<path d="M 180 0 L 180 79 Q 180 88 186.4 94.4 L 205.6 113.6 Q 212 120 221 120 L 883 120 Q 892 120 898.4 126.4 L 949.6 177.6 Q 956 184 956 191.2 L 956 200" stroke-opacity="0.42"></path>
+<path d="M 320 0 L 320 51 Q 320 60 313.6 66.4 L 290.4 89.6 Q 284 96 284 105 L 284 135 Q 284 144 290.4 150.4 L 313.6 173.6 Q 320 180 329 180 L 947 180 Q 956 180 956 189 L 956 200" stroke-opacity="0.36"></path>
+<path d="M 490 0 L 490 51 Q 490 60 483.6 66.4 L 460.4 89.6 Q 454 96 454 105 L 454 111 Q 454 120 460.4 126.4 L 483.6 149.6 Q 490 156 499 156 L 947 156 Q 956 156 956 165 L 956 200" stroke-opacity="0.50"></path>
+<path d="M 640 0 L 640 63 Q 640 72 646.4 78.4 L 669.6 101.6 Q 676 108 685 108 L 811 108 Q 820 108 826.4 114.4 L 849.6 137.6 Q 856 144 865 144 L 947 144 Q 956 144 956 153 L 956 200" stroke-opacity="0.42"></path>
+<path d="M 790 0 L 790 47 Q 790 56 796.4 62.4 L 839.6 105.6 Q 846 112 855 112 L 947 112 Q 956 112 956 121 L 956 200" stroke-opacity="0.34"></path>
+<path d="M 956 150 V 200"></path>
 </g>
-<g fill="#0f1b33" stroke="#4a7fe0" stroke-width="2" stroke-opacity="0.65"><circle cx="400" cy="48" r="3.5"/><circle cx="700" cy="120" r="3.5"/><circle cx="284" cy="120" r="3.5"/><circle cx="700" cy="156" r="3.5"/></g>
+<g fill="#0f1b33" stroke="#4a7fe0" stroke-width="2" stroke-opacity="0.65"><circle cx="400" cy="48" r="3.5"></circle><circle cx="700" cy="120" r="3.5"></circle><circle cx="284" cy="120" r="3.5"></circle><circle cx="700" cy="156" r="3.5"></circle></g>
 </svg>
 </div>
 <div style="position:relative;padding-top:30px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
 <svg viewBox="110 70 720 340" style="width:118px;height:auto" role="img" aria-label="PORT" fill="none" stroke-width="32" stroke-linecap="round" stroke-linejoin="round">
-<g stroke="#ffffff"><path d="M140 170V390"/><circle cx="202" cy="232" r="62"/><circle cx="376" cy="232" r="62"/><path d="M720 92V232A62 62 0 0 0 782 294H800"/></g>
-<path stroke="#4a7fe0" d="M500 294V232A62 62 0 0 1 562 170H800"/>
+<g stroke="#ffffff"><path d="M140 170V390"></path><circle cx="202" cy="232" r="62"></circle><circle cx="376" cy="232" r="62"></circle><path d="M720 92V232A62 62 0 0 0 782 294H800"></path></g>
+<path stroke="#4a7fe0" d="M500 294V232A62 62 0 0 1 562 170H800"></path>
 </svg>
 <a href="#contact" style="display:inline-block;color:#ffffff;text-decoration:none;font-size:16px;padding:12px 26px;border:1px solid #4a7fe0;border-radius:999px">בואו נדבר</a>
 </div>
@@ -67,10 +73,9 @@ a{color:#2f5fc4}a:hover{color:#0f1b33}
 <div style="background:#faf8f5">
 <div class="wrap">
 <div class="row">
-<div class="rail"><div style="position:absolute;top:0;bottom:0;right:43px;width:2px;background:#4a7fe0"></div></div>
-<div style="flex:1;min-width:0;padding:76px 0 20px">
-<h2 style="margin:0;font-size:46px;font-weight:200">איך זה עובד</h2>
-</div>
+<div class="rail"><div style="position:absolute;top:0;bottom:0;right:43px;width:2px;background:#4a7fe0"></div>
+<h2 style="position:absolute;margin:0;top:64px;right:26px;transform-origin:top right;transform:rotate(-90deg);white-space:nowrap;font-size:15px;font-weight:500;letter-spacing:5px;color:#2f5fc4">מכאן מתחילים</h2></div>
+<div style="flex:1;height:210px"></div>
 </div>
 
 <div class="row">
@@ -87,7 +92,7 @@ a{color:#2f5fc4}a:hover{color:#0f1b33}
 <div style="flex:1;min-width:0;padding:52px 0 0;max-width:640px">
 <div style="font-size:13px;letter-spacing:3px;color:#2f5fc4;margin-bottom:8px">02</div>
 <div style="font-size:26px;font-weight:400;margin-bottom:10px">אפיון</div>
-<div style="font-size:17px;line-height:1.8;font-weight:300;color:#39465e">הפתרון מוצג כתוכנית מסודרת, מה ייעשה ומה היקף העבודה. אתם בוחרים.</div>
+<div style="font-size:17px;line-height:1.8;font-weight:300;color:#39465e">הפתרון מוצג כתוכנית מסודרת, מה ייעשה ומה היקף העבודה. אתם מקבלים החלטה מאיפה מתחילים, ומה מבצעים..</div>
 </div>
 </div>
 
@@ -109,7 +114,37 @@ a{color:#2f5fc4}a:hover{color:#0f1b33}
 </div>
 </div>
 
-<div class="row jog" style="height:120px"><div class="rail"><svg viewBox="0 0 88 120" style="position:absolute;top:0;right:0;width:88px;height:120px" aria-hidden="true" fill="none" stroke="#4a7fe0" stroke-width="2" stroke-linecap="round"><path d="M 44 0 L 44 47 Q 44 52 40.5 55.5 L 31.5 64.5 Q 28 68 28 73 L 28 120"/></svg></div><div style="flex:1"></div></div>
+<div class="row jog"><div class="rail"><svg viewBox="0 0 88 72" aria-hidden="true" fill="none" stroke="#4a7fe0" stroke-width="2" stroke-linecap="round"><path d="M 44 0 L 44 22 Q 44 27 40.5 30.5 L 29.5 41.5 Q 26 45 26 50 L 26 72"></path></svg></div><div style="flex:1"></div></div>
+
+<div class="row">
+<div class="rail"><div style="position:absolute;top:0;bottom:0;right:61px;width:2px;background:#4a7fe0"></div>
+<h2 style="position:absolute;margin:0;top:70px;right:44px;transform-origin:top right;transform:rotate(-90deg);white-space:nowrap;font-size:15px;font-weight:500;letter-spacing:5px;color:#2f5fc4">שאלות שחוזרות</h2></div>
+<div style="flex:1;height:170px"></div>
+</div>
+
+<div class="row">
+<div class="rail"><div style="position:absolute;top:0;bottom:0;right:61px;width:2px;background:#4a7fe0"></div></div>
+<div style="flex:1;min-width:0;max-width:720px;padding-bottom:72px">
+<details class="fq">
+<summary><span>אצלי הכול עובד טוב, אני רק רוצה להכניס AI לתהליכי העבודה. אפשר?</span><span class="pl"></span></summary>
+<div style="padding:0 0 26px;font-size:17px;line-height:1.8;font-weight:300;color:#39465e">כן, וזו בקשה נפוצה. לפעמים פגישה אחת מספיקה: בוחרים את הכלי שמתאים לדרך העבודה, מכוונים אותו ומראים איך עובדים איתו.</div>
+</details>
+<details class="fq">
+<summary><span>היום הכול מתנהל אצלנו באקסלים. האם הפתרון שלכם מתאים לנו?</span><span class="pl"></span></summary>
+<div style="padding:0 0 26px;font-size:17px;line-height:1.8;font-weight:300;color:#39465e">בהחלט. רוב הארגונים שמגיעים ל־PORT מנהלים הכול בקבצים, ולרוב הקושי איננו בקבצים עצמם אלא במה שסביבם: גרסאות כפולות, מספרים שלא מסתדרים וזמן שהולך על איסוף. העבודה נבנית סביב הדרך שבה אתם כבר עובדים.</div>
+</details>
+<details class="fq">
+<summary><span>אנחנו עובדים עם כמה מערכות במקביל. נצטרך להחליף אותן?</span><span class="pl"></span></summary>
+<div style="padding:0 0 26px;font-size:17px;line-height:1.8;font-weight:300;color:#39465e">בדרך כלל לא. המטרה היא שהמערכות הקיימות ידברו ביניהן ושהמידע יתכנס לתמונה אחת, ולא להחליף כלים שכבר עובדים. אם בכל זאת תתגלה מערכת שמייצרת יותר עבודה ממה שהיא חוסכת, הדבר יעלה באפיון כהמלצה.</div>
+</details>
+<details class="fq" style="border-bottom:1px solid #e2dccf">
+<summary><span>מה קורה עם המידע שלנו?</span><span class="pl"></span></summary>
+<div style="padding:0 0 26px;font-size:17px;line-height:1.8;font-weight:300;color:#39465e">המידע נשאר שלכם. כלי AI משמשים בעיקר להאצת העבודה הפנימית, וכל שימוש בכלי חיצוני שנוגע בנתונים שלכם מוגדר מראש ובאישורכם.</div>
+</details>
+</div>
+</div>
+
+<div class="row" style="height:120px"><div class="rail"><div style="position:absolute;top:0;bottom:0;right:61px;width:2px;background:#4a7fe0"></div></div><div style="flex:1"></div></div>
 </div>
 </div>
 
@@ -118,23 +153,18 @@ a{color:#2f5fc4}a:hover{color:#0f1b33}
 <div class="row">
 <div class="rail">
 <svg viewBox="0 0 88 140" style="position:absolute;top:0;right:0;width:88px;height:140px" aria-hidden="true">
-<path d="M 28 0 L 28 89 Q 28 95 23.8 99.2 L 8 115" fill="none" stroke="#4a7fe0" stroke-width="2" stroke-linecap="round"/>
-<circle cx="8" cy="115" r="5.5" fill="#4a7fe0"/>
+<path d="M 26 0 L 26 82 Q 26 88 21.8 92.2 L 8 106" fill="none" stroke="#4a7fe0" stroke-width="2" stroke-linecap="round"></path>
+<circle cx="8" cy="106" r="5.5" fill="#4a7fe0"></circle>
 </svg>
 </div>
-<div style="flex:1;min-width:0;padding-top:92px">
-<p style="margin:0;max-width:900px;font-size:34px;line-height:1.45;font-weight:200;color:#ffffff">מחכה להכיר את התהליכים שלך, ולמצוא להם עוגן</p>
-<div style="margin-top:22px;font-size:22px;font-weight:300;color:#ffffff">— אפרת רבינוביץ</div>
-<div style="margin-top:46px;display:flex;flex-wrap:wrap;gap:8px 64px;font-size:21px;font-weight:300">
+<div style="flex:1;min-width:0;max-width:900px;padding-top:92px">
+<p style="margin:0;font-size:22px;line-height:1.6;font-weight:300;color:#ffffff">מחכה להכיר את התהליכים שלך, ולמצוא להם עוגן</p>
+<div style="margin-top:30px;display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;font-size:17px;font-weight:300">
+<span style="white-space:nowrap;color:#8ea4cf">אפרת רבינוביץ</span>
+<span style="color:#4a7fe0">·</span>
 <a class="q" href="mailto:port@gmail.com" dir="ltr" style="white-space:nowrap">port@gmail.com</a>
+<span style="color:#4a7fe0">·</span>
 <a class="q" href="tel:0527150899" dir="ltr" style="white-space:nowrap">052-715-0899</a>
-</div>
-<div style="margin-top:88px;padding-top:26px;border-top:1px solid #253a5e;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px">
-<svg viewBox="110 70 720 340" style="width:76px;height:auto" role="img" aria-label="PORT" fill="none" stroke-width="32" stroke-linecap="round" stroke-linejoin="round">
-<g stroke="#8ea4cf"><path d="M140 170V390"/><circle cx="202" cy="232" r="62"/><circle cx="376" cy="232" r="62"/><path d="M720 92V232A62 62 0 0 0 782 294H800"/></g>
-<path stroke="#4a7fe0" d="M500 294V232A62 62 0 0 1 562 170H800"/>
-</svg>
-<span style="font-size:14px;font-weight:300;color:#6b86c0">תהליכים מוצאים עוגן</span>
 </div>
 </div>
 </div>
