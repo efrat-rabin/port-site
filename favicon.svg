@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>PORT</title>
+  <rect width="64" height="64" rx="12" fill="#0B182C"/>
+  <path d="M18 50 V28 A14 14 0 0 1 32 14 H46" fill="none" stroke="#467ADE" stroke-width="8" stroke-linecap="round"/>
+</svg>
